@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CS Course List</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <h1>Computer Science Course Catalog</h1>
+    <div class="course-container">
+        <% courses.forEach(function(item) { %>
+            <div class="category-card">
+                <h3><%= item.category %></h3>
+                <ul>
+                    <% item.subjects.forEach(function(subject) { %>
+                        <li><%= subject %></li>
+                    <% }); %>
+                </ul>
+            </div>
+        <% }); %>
+    </div>
+</body>
+</html>
